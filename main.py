@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "It works on my machine — because only mine has PLEASE_WORK=true in .env, "
-    "a warm cache, and nobody double-clicking Pay at 09:03 while the CEO "
-    "watches the live demo."
+    "It works on my machine — mine still thinks localhost:3000 IS production, "
+    "runs seven hours ahead of the server, and at 02:47 nobody had yet "
+    "double-clicked Pay in front of the CEO."
 )
 
 
